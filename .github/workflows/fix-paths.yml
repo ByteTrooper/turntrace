@@ -35,4 +35,4 @@ jobs:
           done
           git rm -f .github/workflows/fix-paths.yml
           git commit -m "chore: normalise uploaded file paths"
-          git push
+          git push origin HEAD:main
