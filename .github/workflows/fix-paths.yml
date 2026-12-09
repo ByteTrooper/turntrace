@@ -1,0 +1,38 @@
+name: fix-paths
+
+# One-off repair: files uploaded through the web uploader kept the numeric
+# prefixes the uploader adds to staged files. Strip them, then remove this
+# workflow in the same commit.
+
+on:
+  push:
+    paths:
+      - .github/workflows/fix-paths.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Strip numeric prefixes from uploaded paths
+        run: |
+          set -euo pipefail
+          git config user.name "turntrace bot"
+          git config user.email "actions@users.noreply.github.com"
+          git ls-files -z | while IFS= read -r -d '' f; do
+            dir=$(dirname "$f")
+            base=$(basename "$f")
+            if [[ "$base" =~ ^[0-9]+-(.+)$ ]]; then
+              target="${BASH_REMATCH[1]}"
+              if [ "$dir" != "." ]; then target="$dir/$target"; fi
+              echo "rename $f -> $target"
+              git mv "$f" "$target"
+            fi
+          done
+          git rm -f .github/workflows/fix-paths.yml
+          git commit -m "chore: normalise uploaded file paths"
+          git push
