@@ -1,0 +1,1548 @@
+{
+  "bundle": "turntrace-bundle/v0.1",
+  "generated_by": "scripts/gen-traces.mjs",
+  "seed": 20261209,
+  "count": 40,
+  "traces": [
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-01-english-short",
+      "label": "English, short answer #1",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 61
+        },
+        {
+          "stage": "stt",
+          "start_ms": 73,
+          "dur_ms": 240
+        },
+        {
+          "stage": "llm",
+          "start_ms": 322,
+          "dur_ms": 423
+        },
+        {
+          "stage": "tts",
+          "start_ms": 756,
+          "dur_ms": 92
+        },
+        {
+          "stage": "playback",
+          "start_ms": 848,
+          "dur_ms": 984
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-02-hindi-code-switch",
+      "label": "Hindi code-switch #2",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 104
+        },
+        {
+          "stage": "stt",
+          "start_ms": 129,
+          "dur_ms": 267
+        },
+        {
+          "stage": "llm",
+          "start_ms": 411,
+          "dur_ms": 342
+        },
+        {
+          "stage": "tts",
+          "start_ms": 760,
+          "dur_ms": 134
+        },
+        {
+          "stage": "playback",
+          "start_ms": 894,
+          "dur_ms": 686
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-03-tool-call",
+      "label": "Tool call, two LLM passes #3",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 100
+        },
+        {
+          "stage": "stt",
+          "start_ms": 113,
+          "dur_ms": 324
+        },
+        {
+          "stage": "llm",
+          "start_ms": 443,
+          "dur_ms": 315
+        },
+        {
+          "stage": "tool",
+          "start_ms": 764,
+          "dur_ms": 192
+        },
+        {
+          "stage": "llm",
+          "start_ms": 956,
+          "dur_ms": 161
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1122,
+          "dur_ms": 116
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1238,
+          "dur_ms": 799
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-04-slow-tts",
+      "label": "Slow TTS first byte #4",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 100
+        },
+        {
+          "stage": "stt",
+          "start_ms": 100,
+          "dur_ms": 246
+        },
+        {
+          "stage": "llm",
+          "start_ms": 351,
+          "dur_ms": 350
+        },
+        {
+          "stage": "tts",
+          "start_ms": 702,
+          "dur_ms": 318
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1020,
+          "dur_ms": 956
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-05-english-short",
+      "label": "English, short answer #5",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 92
+        },
+        {
+          "stage": "stt",
+          "start_ms": 108,
+          "dur_ms": 171
+        },
+        {
+          "stage": "llm",
+          "start_ms": 301,
+          "dur_ms": 368
+        },
+        {
+          "stage": "tts",
+          "start_ms": 681,
+          "dur_ms": 123
+        },
+        {
+          "stage": "playback",
+          "start_ms": 804,
+          "dur_ms": 1213
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-06-hindi-code-switch",
+      "label": "Hindi code-switch #6",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 116
+        },
+        {
+          "stage": "stt",
+          "start_ms": 133,
+          "dur_ms": 376
+        },
+        {
+          "stage": "llm",
+          "start_ms": 532,
+          "dur_ms": 349
+        },
+        {
+          "stage": "tts",
+          "start_ms": 883,
+          "dur_ms": 183
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1066,
+          "dur_ms": 738
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-07-tool-call",
+      "label": "Tool call, two LLM passes #7",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 109
+        },
+        {
+          "stage": "stt",
+          "start_ms": 117,
+          "dur_ms": 222
+        },
+        {
+          "stage": "llm",
+          "start_ms": 343,
+          "dur_ms": 414
+        },
+        {
+          "stage": "tool",
+          "start_ms": 770,
+          "dur_ms": 275
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1045,
+          "dur_ms": 163
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1211,
+          "dur_ms": 119
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1330,
+          "dur_ms": 1294
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-08-slow-tts",
+      "label": "Slow TTS first byte #8",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 71
+        },
+        {
+          "stage": "stt",
+          "start_ms": 82,
+          "dur_ms": 326
+        },
+        {
+          "stage": "llm",
+          "start_ms": 420,
+          "dur_ms": 368
+        },
+        {
+          "stage": "tts",
+          "start_ms": 789,
+          "dur_ms": 541
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1330,
+          "dur_ms": 1228
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-09-english-short",
+      "label": "English, short answer #9",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 65
+        },
+        {
+          "stage": "stt",
+          "start_ms": 77,
+          "dur_ms": 233
+        },
+        {
+          "stage": "llm",
+          "start_ms": 321,
+          "dur_ms": 254
+        },
+        {
+          "stage": "tts",
+          "start_ms": 583,
+          "dur_ms": 128
+        },
+        {
+          "stage": "playback",
+          "start_ms": 711,
+          "dur_ms": 1053
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-10-hindi-code-switch",
+      "label": "Hindi code-switch #10",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 112
+        },
+        {
+          "stage": "stt",
+          "start_ms": 112,
+          "dur_ms": 382
+        },
+        {
+          "stage": "llm",
+          "start_ms": 496,
+          "dur_ms": 354
+        },
+        {
+          "stage": "tts",
+          "start_ms": 865,
+          "dur_ms": 193
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1058,
+          "dur_ms": 645
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-11-tool-call",
+      "label": "Tool call, two LLM passes #11",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 96
+        },
+        {
+          "stage": "stt",
+          "start_ms": 106,
+          "dur_ms": 274
+        },
+        {
+          "stage": "llm",
+          "start_ms": 398,
+          "dur_ms": 300
+        },
+        {
+          "stage": "tool",
+          "start_ms": 717,
+          "dur_ms": 275
+        },
+        {
+          "stage": "llm",
+          "start_ms": 995,
+          "dur_ms": 159
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1158,
+          "dur_ms": 123
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1281,
+          "dur_ms": 1022
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-12-slow-tts",
+      "label": "Slow TTS first byte #12",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 82
+        },
+        {
+          "stage": "stt",
+          "start_ms": 102,
+          "dur_ms": 196
+        },
+        {
+          "stage": "llm",
+          "start_ms": 321,
+          "dur_ms": 423
+        },
+        {
+          "stage": "tts",
+          "start_ms": 746,
+          "dur_ms": 553
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1299,
+          "dur_ms": 956
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-13-english-short",
+      "label": "English, short answer #13",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 129
+        },
+        {
+          "stage": "stt",
+          "start_ms": 145,
+          "dur_ms": 175
+        },
+        {
+          "stage": "llm",
+          "start_ms": 329,
+          "dur_ms": 370
+        },
+        {
+          "stage": "tts",
+          "start_ms": 714,
+          "dur_ms": 168
+        },
+        {
+          "stage": "playback",
+          "start_ms": 882,
+          "dur_ms": 851
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-14-hindi-code-switch",
+      "label": "Hindi code-switch #14",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 129
+        },
+        {
+          "stage": "stt",
+          "start_ms": 152,
+          "dur_ms": 262
+        },
+        {
+          "stage": "llm",
+          "start_ms": 429,
+          "dur_ms": 408
+        },
+        {
+          "stage": "tts",
+          "start_ms": 850,
+          "dur_ms": 201
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1051,
+          "dur_ms": 649
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-15-tool-call",
+      "label": "Tool call, two LLM passes #15",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 115
+        },
+        {
+          "stage": "stt",
+          "start_ms": 129,
+          "dur_ms": 237
+        },
+        {
+          "stage": "llm",
+          "start_ms": 371,
+          "dur_ms": 442
+        },
+        {
+          "stage": "tool",
+          "start_ms": 815,
+          "dur_ms": 231
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1053,
+          "dur_ms": 116
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1170,
+          "dur_ms": 165
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1335,
+          "dur_ms": 860
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-16-slow-tts",
+      "label": "Slow TTS first byte #16",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 73
+        },
+        {
+          "stage": "stt",
+          "start_ms": 94,
+          "dur_ms": 310
+        },
+        {
+          "stage": "llm",
+          "start_ms": 426,
+          "dur_ms": 411
+        },
+        {
+          "stage": "tts",
+          "start_ms": 850,
+          "dur_ms": 471
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1321,
+          "dur_ms": 879
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-17-english-short",
+      "label": "English, short answer #17",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 97
+        },
+        {
+          "stage": "stt",
+          "start_ms": 102,
+          "dur_ms": 244
+        },
+        {
+          "stage": "llm",
+          "start_ms": 370,
+          "dur_ms": 424
+        },
+        {
+          "stage": "tts",
+          "start_ms": 816,
+          "dur_ms": 111
+        },
+        {
+          "stage": "playback",
+          "start_ms": 927,
+          "dur_ms": 947
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-18-hindi-code-switch",
+      "label": "Hindi code-switch #18",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 115
+        },
+        {
+          "stage": "stt",
+          "start_ms": 137,
+          "dur_ms": 292
+        },
+        {
+          "stage": "llm",
+          "start_ms": 443,
+          "dur_ms": 318
+        },
+        {
+          "stage": "tts",
+          "start_ms": 767,
+          "dur_ms": 154
+        },
+        {
+          "stage": "playback",
+          "start_ms": 921,
+          "dur_ms": 638
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-19-tool-call",
+      "label": "Tool call, two LLM passes #19",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 89
+        },
+        {
+          "stage": "stt",
+          "start_ms": 98,
+          "dur_ms": 244
+        },
+        {
+          "stage": "llm",
+          "start_ms": 355,
+          "dur_ms": 478
+        },
+        {
+          "stage": "tool",
+          "start_ms": 838,
+          "dur_ms": 222
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1074,
+          "dur_ms": 179
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1273,
+          "dur_ms": 103
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1376,
+          "dur_ms": 706
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-20-slow-tts",
+      "label": "Slow TTS first byte #20",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 78
+        },
+        {
+          "stage": "stt",
+          "start_ms": 90,
+          "dur_ms": 222
+        },
+        {
+          "stage": "llm",
+          "start_ms": 321,
+          "dur_ms": 307
+        },
+        {
+          "stage": "tts",
+          "start_ms": 644,
+          "dur_ms": 508
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1152,
+          "dur_ms": 867
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-21-english-short",
+      "label": "English, short answer #21",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 105
+        },
+        {
+          "stage": "stt",
+          "start_ms": 108,
+          "dur_ms": 248
+        },
+        {
+          "stage": "llm",
+          "start_ms": 367,
+          "dur_ms": 227
+        },
+        {
+          "stage": "tts",
+          "start_ms": 596,
+          "dur_ms": 102
+        },
+        {
+          "stage": "playback",
+          "start_ms": 698,
+          "dur_ms": 890
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-22-hindi-code-switch",
+      "label": "Hindi code-switch #22",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 142
+        },
+        {
+          "stage": "stt",
+          "start_ms": 166,
+          "dur_ms": 332
+        },
+        {
+          "stage": "llm",
+          "start_ms": 499,
+          "dur_ms": 379
+        },
+        {
+          "stage": "tts",
+          "start_ms": 893,
+          "dur_ms": 119
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1012,
+          "dur_ms": 1015
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-23-tool-call",
+      "label": "Tool call, two LLM passes #23",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 84
+        },
+        {
+          "stage": "stt",
+          "start_ms": 102,
+          "dur_ms": 284
+        },
+        {
+          "stage": "llm",
+          "start_ms": 405,
+          "dur_ms": 283
+        },
+        {
+          "stage": "tool",
+          "start_ms": 695,
+          "dur_ms": 251
+        },
+        {
+          "stage": "llm",
+          "start_ms": 953,
+          "dur_ms": 102
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1071,
+          "dur_ms": 179
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1250,
+          "dur_ms": 1343
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-24-slow-tts",
+      "label": "Slow TTS first byte #24",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 137
+        },
+        {
+          "stage": "stt",
+          "start_ms": 167,
+          "dur_ms": 258
+        },
+        {
+          "stage": "llm",
+          "start_ms": 437,
+          "dur_ms": 444
+        },
+        {
+          "stage": "tts",
+          "start_ms": 894,
+          "dur_ms": 582
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1476,
+          "dur_ms": 1392
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-25-english-short",
+      "label": "English, short answer #25",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 116
+        },
+        {
+          "stage": "stt",
+          "start_ms": 121,
+          "dur_ms": 267
+        },
+        {
+          "stage": "llm",
+          "start_ms": 393,
+          "dur_ms": 428
+        },
+        {
+          "stage": "tts",
+          "start_ms": 824,
+          "dur_ms": 148
+        },
+        {
+          "stage": "playback",
+          "start_ms": 972,
+          "dur_ms": 733
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-26-hindi-code-switch",
+      "label": "Hindi code-switch #26",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 132
+        },
+        {
+          "stage": "stt",
+          "start_ms": 150,
+          "dur_ms": 263
+        },
+        {
+          "stage": "llm",
+          "start_ms": 438,
+          "dur_ms": 328
+        },
+        {
+          "stage": "tts",
+          "start_ms": 772,
+          "dur_ms": 114
+        },
+        {
+          "stage": "playback",
+          "start_ms": 886,
+          "dur_ms": 1168
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-27-tool-call",
+      "label": "Tool call, two LLM passes #27",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 71
+        },
+        {
+          "stage": "stt",
+          "start_ms": 85,
+          "dur_ms": 303
+        },
+        {
+          "stage": "llm",
+          "start_ms": 395,
+          "dur_ms": 471
+        },
+        {
+          "stage": "tool",
+          "start_ms": 873,
+          "dur_ms": 195
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1075,
+          "dur_ms": 139
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1221,
+          "dur_ms": 140
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1361,
+          "dur_ms": 707
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-28-slow-tts",
+      "label": "Slow TTS first byte #28",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 85
+        },
+        {
+          "stage": "stt",
+          "start_ms": 100,
+          "dur_ms": 324
+        },
+        {
+          "stage": "llm",
+          "start_ms": 439,
+          "dur_ms": 426
+        },
+        {
+          "stage": "tts",
+          "start_ms": 890,
+          "dur_ms": 343
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1233,
+          "dur_ms": 676
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-29-english-short",
+      "label": "English, short answer #29",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 78
+        },
+        {
+          "stage": "stt",
+          "start_ms": 80,
+          "dur_ms": 255
+        },
+        {
+          "stage": "llm",
+          "start_ms": 345,
+          "dur_ms": 231
+        },
+        {
+          "stage": "tts",
+          "start_ms": 594,
+          "dur_ms": 126
+        },
+        {
+          "stage": "playback",
+          "start_ms": 720,
+          "dur_ms": 698
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-30-hindi-code-switch",
+      "label": "Hindi code-switch #30",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 130
+        },
+        {
+          "stage": "stt",
+          "start_ms": 133,
+          "dur_ms": 271
+        },
+        {
+          "stage": "llm",
+          "start_ms": 418,
+          "dur_ms": 450
+        },
+        {
+          "stage": "tts",
+          "start_ms": 897,
+          "dur_ms": 201
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1098,
+          "dur_ms": 1140
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-31-tool-call",
+      "label": "Tool call, two LLM passes #31",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 93
+        },
+        {
+          "stage": "stt",
+          "start_ms": 108,
+          "dur_ms": 335
+        },
+        {
+          "stage": "llm",
+          "start_ms": 462,
+          "dur_ms": 408
+        },
+        {
+          "stage": "tool",
+          "start_ms": 879,
+          "dur_ms": 170
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1055,
+          "dur_ms": 125
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1196,
+          "dur_ms": 142
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1338,
+          "dur_ms": 773
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-32-slow-tts",
+      "label": "Slow TTS first byte #32",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 113
+        },
+        {
+          "stage": "stt",
+          "start_ms": 132,
+          "dur_ms": 224
+        },
+        {
+          "stage": "llm",
+          "start_ms": 377,
+          "dur_ms": 375
+        },
+        {
+          "stage": "tts",
+          "start_ms": 774,
+          "dur_ms": 512
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1286,
+          "dur_ms": 1150
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-33-english-short",
+      "label": "English, short answer #33",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 75
+        },
+        {
+          "stage": "stt",
+          "start_ms": 88,
+          "dur_ms": 300
+        },
+        {
+          "stage": "llm",
+          "start_ms": 404,
+          "dur_ms": 433
+        },
+        {
+          "stage": "tts",
+          "start_ms": 852,
+          "dur_ms": 156
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1008,
+          "dur_ms": 827
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-34-hindi-code-switch",
+      "label": "Hindi code-switch #34",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 133
+        },
+        {
+          "stage": "stt",
+          "start_ms": 155,
+          "dur_ms": 361
+        },
+        {
+          "stage": "llm",
+          "start_ms": 527,
+          "dur_ms": 385
+        },
+        {
+          "stage": "tts",
+          "start_ms": 928,
+          "dur_ms": 117
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1045,
+          "dur_ms": 1278
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-35-tool-call",
+      "label": "Tool call, two LLM passes #35",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 85
+        },
+        {
+          "stage": "stt",
+          "start_ms": 102,
+          "dur_ms": 341
+        },
+        {
+          "stage": "llm",
+          "start_ms": 446,
+          "dur_ms": 382
+        },
+        {
+          "stage": "tool",
+          "start_ms": 844,
+          "dur_ms": 225
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1080,
+          "dur_ms": 152
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1240,
+          "dur_ms": 189
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1429,
+          "dur_ms": 956
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-36-slow-tts",
+      "label": "Slow TTS first byte #36",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 127
+        },
+        {
+          "stage": "stt",
+          "start_ms": 155,
+          "dur_ms": 267
+        },
+        {
+          "stage": "llm",
+          "start_ms": 432,
+          "dur_ms": 288
+        },
+        {
+          "stage": "tts",
+          "start_ms": 750,
+          "dur_ms": 368
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1118,
+          "dur_ms": 645
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-37-english-short",
+      "label": "English, short answer #37",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 86
+        },
+        {
+          "stage": "stt",
+          "start_ms": 104,
+          "dur_ms": 241
+        },
+        {
+          "stage": "llm",
+          "start_ms": 367,
+          "dur_ms": 250
+        },
+        {
+          "stage": "tts",
+          "start_ms": 635,
+          "dur_ms": 104
+        },
+        {
+          "stage": "playback",
+          "start_ms": 739,
+          "dur_ms": 1266
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-38-hindi-code-switch",
+      "label": "Hindi code-switch #38",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 96
+        },
+        {
+          "stage": "stt",
+          "start_ms": 112,
+          "dur_ms": 360
+        },
+        {
+          "stage": "llm",
+          "start_ms": 490,
+          "dur_ms": 545
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1061,
+          "dur_ms": 196
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1257,
+          "dur_ms": 1092
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-39-tool-call",
+      "label": "Tool call, two LLM passes #39",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 96
+        },
+        {
+          "stage": "stt",
+          "start_ms": 108,
+          "dur_ms": 302
+        },
+        {
+          "stage": "llm",
+          "start_ms": 411,
+          "dur_ms": 444
+        },
+        {
+          "stage": "tool",
+          "start_ms": 869,
+          "dur_ms": 277
+        },
+        {
+          "stage": "llm",
+          "start_ms": 1164,
+          "dur_ms": 133
+        },
+        {
+          "stage": "tts",
+          "start_ms": 1306,
+          "dur_ms": 154
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1460,
+          "dur_ms": 607
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    },
+    {
+      "schema": "turntrace/v0.1",
+      "id": "synthetic-40-slow-tts",
+      "label": "Slow TTS first byte #40",
+      "source": "synthetic",
+      "spans": [
+        {
+          "stage": "vad",
+          "start_ms": 0,
+          "dur_ms": 114
+        },
+        {
+          "stage": "stt",
+          "start_ms": 124,
+          "dur_ms": 213
+        },
+        {
+          "stage": "llm",
+          "start_ms": 366,
+          "dur_ms": 407
+        },
+        {
+          "stage": "tts",
+          "start_ms": 793,
+          "dur_ms": 354
+        },
+        {
+          "stage": "playback",
+          "start_ms": 1147,
+          "dur_ms": 705
+        }
+      ],
+      "slo": {
+        "time_to_first_audio_ms": 1200
+      }
+    }
+  ]
+}
