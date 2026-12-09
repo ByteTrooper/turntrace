@@ -1,8 +1,10 @@
 name: fix-paths
 
 # One-off repair: files uploaded through the web uploader kept the numeric
-# prefixes the uploader adds to staged files. Strip them, then remove this
-# workflow in the same commit.
+# prefixes the uploader adds to staged files. Strip them.
+#
+# GITHUB_TOKEN cannot modify files under .github/workflows, so this workflow
+# skips those paths; they are renamed by hand in the web editor.
 
 on:
   push:
@@ -20,19 +22,25 @@ jobs:
       - uses: actions/checkout@v4
       - name: Strip numeric prefixes from uploaded paths
         run: |
-          set -euo pipefail
+          set +e
           git config user.name "turntrace bot"
           git config user.email "actions@users.noreply.github.com"
-          git ls-files -z | while IFS= read -r -d '' f; do
-            dir=$(dirname "$f")
+          for f in $(git ls-files); do
+            case "$f" in
+              .github/workflows/*) echo "skip $f"; continue ;;
+            esac
             base=$(basename "$f")
-            if [[ "$base" =~ ^[0-9]+-(.+)$ ]]; then
-              target="${BASH_REMATCH[1]}"
-              if [ "$dir" != "." ]; then target="$dir/$target"; fi
-              echo "rename $f -> $target"
-              git mv "$f" "$target"
-            fi
+            dir=$(dirname "$f")
+            new=$(echo "$base" | sed -E 's/^[0-9]+-//')
+            if [ "$new" = "$base" ]; then continue; fi
+            if [ "$dir" = "." ]; then target="$new"; else target="$dir/$new"; fi
+            git mv "$f" "$target" && echo "moved $f -> $target"
           done
-          git rm -f .github/workflows/fix-paths.yml
-          git commit -m "chore: normalise uploaded file paths"
+          git add -A
+          git commit -m "chore: normalise uploaded file paths" 
+          echo "commit_rc=$?"
           git push origin HEAD:main
+          echo "push_rc=$?"
+          echo "--- status ---"
+          git status --short | head -30
+          git log --oneline -3
