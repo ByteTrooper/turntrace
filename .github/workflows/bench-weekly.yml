@@ -1,0 +1,29 @@
+name: bench-weekly
+
+# A scheduled benchmark so latency drift shows up without anyone remembering
+# to run it. Each run uses a different seed, so it exercises new turns.
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Generate 400 turns with a run-derived seed
+        run: node scripts/gen-traces.mjs --count 400 --seed ${{ github.run_number }} --out "$RUNNER_TEMP/traces-weekly.json"
+      - name: Report
+        run: node scripts/summarize.mjs "$RUNNER_TEMP/traces-weekly.json" | tee "$RUNNER_TEMP/bench-report.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bench-report
+          path: ${{ runner.temp }}/bench-report.txt
