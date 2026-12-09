@@ -1,0 +1,17 @@
+{
+  "name": "turntrace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open trace format and viewer for realtime voice-agent turns: see which stage owns your p95.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "node --test",
+    "traces": "node scripts/gen-traces.mjs",
+    "report": "node scripts/summarize.mjs"
+  }
+}
